@@ -1,2 +1,3 @@
 # spot-directory
-Project files are submitted separately.
+
+The full source code is in StudySpotFinder.zip, attached to the course submission.
